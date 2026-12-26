@@ -1,0 +1,97 @@
+FROZEN NOTE, study 1814, "Robots and Reshoring: Evidence from Mexican Labor Markets", Faber (2020)
+Written before any of our code ran. Clock: Sat Dec 26 12:46 PST 2026 (date command), written at about 12:55.
+
+1. Main number and its place
+   Table 1, Panel B (2SLS), column 3 of the author's manuscript of 20 May 2020 (page 16 of the manuscript;
+   the same table in the article, Journal of International Economics 127, 2020): coefficient on exposure to
+   foreign robots (variable exp_fr) = -0.58, standard error (0.14), three stars, 3,610 observations,
+   1,805 commuting zones. Dependent variable: decadal change in the employment-to-working-age-population ratio
+   times 100 (d_empl_to_pop). The author names column 3 the preferred specification (Section 5.2).
+
+2. Match rule
+   Main: our coefficient rounds to -0.58 at two decimals AND our standard error rounds to 0.14 AND N = 3,610
+   AND 1,805 clusters. (Two printed digits, so the 4 percent band is not used alone.)
+   Free targets (the author's own Stata output in the package): 04-logs/01-reg_cz_stacked.log prints the
+   column 3 cell as -.5762569 (s.e. .142029). For each regression of Table 1 that we run, every coefficient
+   on exp_dr and exp_fr (Panels B, C, D: the endogenous or instrument terms; Panel A: ex_exp_dr, ex_exp_fr)
+   and its standard error must be less than 0.000005 apart from the log's printed value, unless the log
+   prints fewer digits, then it must round to the log's digits. 03-results/tab1a.txt to tab1d.txt (two
+   decimals) must agree after rounding.
+   Second check (the paper's arithmetic, Section 5.2, page 22 of the manuscript): coefficient x mean of
+   exp_fr (paper: 0.30) = 0.17 points a decade; x 2.5 decades = 0.43 points for 1990-2015; x the average
+   working-age population of about 62 million (as printed; not in the package) = about 270,000 jobs.
+   Pass: our mean rounds to 0.30, and the three products round to 0.17, 0.43, and 270,000 at two significant
+   digits (260,000 to 280,000 counts as "about 270,000"; we will print the exact number).
+
+3. Inputs, address and release
+   replication_package_faber20.zip, Mendeley Data, "Data and code for: Robots and Reshoring: Evidence from
+   Mexican Labor Markets", version 1, published 2 September 2020, DOI 10.17632/9f59b854p6.1, CC BY 4.0,
+   347,552,627 bytes, sha256 6a21200e49b4d10ab815d4cd5019bbd43519c3c43aeababd518ba6cda442947f (our hash of
+   the copy on the project disk). Read from the zip in memory:
+   replication_package_faber20/01-final_data/cz_stacked.dta (data),
+   replication_package_faber20/02-do_files/01-reg_cz_stacked.do (variable lists and commands: our code parses
+   the Table 1 block of this file, nothing is typed),
+   replication_package_faber20/04-logs/01-reg_cz_stacked.log and 03-results/tab1a.txt to tab1d.txt (targets).
+
+4. Choices the paper leaves open, with the option chosen
+   a. Estimator: Stata ivreg2 (user-written), 2SLS, two endogenous (exp_dr, exp_fr), two excluded
+      instruments (ex_exp_dr, ex_exp_fr), all other regressors exogenous and included in the instrument set,
+      with a constant. Chosen because the do-file says so.
+   b. Weights: [w=n_workage1990] is read by Stata as analytic weights (the log says "analytic weights
+      assumed"). Coefficients and clustered variances do not depend on the scale of analytic weights, so
+      the raw weights are used.
+   c. Clustering: by cz. ivreg2 without the option small applies NO finite-sample factor: V = bread x sum over
+      clusters of score outer products x bread, scores = sum of w_i * xhat_i * e_i with e the structural
+      residual (y minus X b, X with the actual endogenous values). Stata reg (Panels A, C, D) applies
+      G/(G-1) x (N-1)/(N-K), K = number of estimated coefficients including the constant.
+   d. Factor variables: i.year gives a 2000 dummy (base 1990), i.region gives dummies for regions 2 to 8
+      (base 1). The rows used are those with no missing value in any variable of the command (Stata listwise
+      deletion); "if exp_maq1990!=0" keeps rows with exp_maq1990 not equal to 0 (none are missing).
+   e. Precision: 23 of the 30 variables used are stored by Stata as float (single precision); Stata
+      computes in double from the stored float values. We read them as float32 and convert to float64
+      exactly, which is what Stata does. No variable is rounded.
+   f. Column 6 (xtreg fe and xtivreg2 fe, CZ fixed effects): within transformation by cz (the weight is
+      constant within a CZ, so plain demeaning), no constant, regressors that become zero or collinear after
+      demeaning dropped (as Stata omits them). xtivreg2 without small: no finite-sample factor. xtreg fe
+      with cluster: G/(G-1) x (N-1)/(N-K) with K = kept within regressors + 1 for the constant, the absorbed
+      CZ effects not counted (clusters nest the panels). This column is secondary; its standard errors are
+      the convention I am least sure of.
+   g. The mean of exp_fr for the second check: weighted by n_workage1990 over the 3,610 rows of the column
+      3 regression (Section 6.3 of the paper gives mean 0.30 and s.d. 1.34 for "a CZ's exposure to foreign
+      robots" in the column 3 setting). Table A1's 0.81 is the 1993-2015 long difference and is not used.
+
+5. Tests that must fail (in test/)
+   - Unweighted 2SLS of column 3 must not give -0.58 (it is column 4's specification, printed -0.61).
+   - OLS of d_empl_to_pop on exp_fr with the column 3 controls (no instruments) must not give -0.58 (0.14)
+     as a pair; we report what it gives.
+   - The instrument ex_exp_fr shuffled across rows (fixed seed) must not give -0.58.
+   - A missing input file must stop run_all.py with a clear message.
+
+6. What I had already seen before writing this
+   - The paper's Table 1 (all panels, printed values) and the magnitude passage (0.30, 0.17, 0.43, 62
+     million, 270,000).
+   - From the triage note: the log value -.5762569 (s.e. .142029), N 3610, 1805 clusters, the first-stage
+     summary of column 3, and the triage's own arithmetic on the data: weighted mean of exp_fr 0.302, s.d.
+     1.343. Also tab1b.txt (all six columns at two decimals) and the log lines 637 to 730.
+   - The data's variable types and the count of missing values (2 rows of d_empl_to_pop missing).
+   - Our own pencil arithmetic: 0.5763 x 0.302 x 2.5 x 620,000 is about 270,000.
+   Nothing of ours has run.
+
+7. Level aimed at: 6 (the prepared data set cz_stacked.dta is processed data; the robot counts of the
+   International Federation of Robotics behind it are sold under licence and IPUMS extracts are not in the
+   package, so the chain cannot start from raw public data). The result is about robots, the study's own
+   technology.
+
+Added 2026-12-26 13:10, after the first run (nothing above changed): the check "0.43 points over 1990-2015"
+failed: our unrounded product is 0.4355 (rounds to 0.44). The paper's 0.43 is its rounded 0.17 x 2.5 = 0.425.
+A diagnostic line saying so was added to the checks; the check stays a FAIL. The main number and the
+270,000 passed on the first run. Column 6 conventions (choice f) gave the log's values on the first run.
+
+Correction 2026-12-26 13:20 (nothing above changed): the preferred-specification sentence and the magnitude
+passage (0.30, 0.17, 0.43, 62 million, 270,000) are in Section 5.4 "Magnitude" (printed page 22 of the
+manuscript), not Section 5.2. Table 1 is on printed page 16.
+
+Second check, 2026-12-26 12:55 (by the checking helper; nothing above changed): the two additions above carry the
+stamps 13:10 and 13:20, but both were in this file by 12:51 (file time); the stamps are not clock readings. The sentence
+"The paper's 0.43 is its rounded 0.17 x 2.5" is one reading only: 0.58 x 0.30 x 2.5 = 0.435 also gives 0.43 when rounded
+down. No claim is made about how the author rounded.

@@ -1,0 +1,248 @@
+PASS	MAIN Table 1 Panel B col 3, exposure to foreign robots: coef -0.5762569 (s.e. 0.1420290), N 3610, clusters 1805	ours=-0.58 (0.14) N=3610 G=1805	target=-0.58 (0.14) N=3610 G=1805
+PASS	Table 1 Panel A col 1 (reg): N	ours=3610	target=3610
+PASS	Table 1 Panel A col 1 (reg): clusters	ours=1805	target=1805
+PASS	Table 1 Panel A col 1 (reg): ex_exp_dr coefficient vs log	ours=-0.6020293	target=-.6020293
+PASS	Table 1 Panel A col 1 (reg): ex_exp_dr s.e. vs log	ours=0.3272982	target=.3272982
+PASS	Table 1 Panel A col 1 (reg): ex_exp_dr coefficient vs tab1a.txt	ours=-0.60	target=-0.60
+PASS	Table 1 Panel A col 1 (reg): ex_exp_dr s.e. vs tab1a.txt	ours=0.33	target=0.33
+PASS	Table 1 Panel A col 1 (reg): ex_exp_fr coefficient vs log	ours=-0.6281915	target=-.6281915
+PASS	Table 1 Panel A col 1 (reg): ex_exp_fr s.e. vs log	ours=0.2014285	target=.2014285
+PASS	Table 1 Panel A col 1 (reg): ex_exp_fr coefficient vs tab1a.txt	ours=-0.63	target=-0.63
+PASS	Table 1 Panel A col 1 (reg): ex_exp_fr s.e. vs tab1a.txt	ours=0.20	target=0.20
+PASS	Table 1 Panel A col 2 (reg): N	ours=3610	target=3610
+PASS	Table 1 Panel A col 2 (reg): clusters	ours=1805	target=1805
+PASS	Table 1 Panel A col 2 (reg): ex_exp_dr coefficient vs log	ours=-0.1823988	target=-.1823988
+PASS	Table 1 Panel A col 2 (reg): ex_exp_dr s.e. vs log	ours=0.2620650	target=.262065
+PASS	Table 1 Panel A col 2 (reg): ex_exp_dr coefficient vs tab1a.txt	ours=-0.18	target=-0.18
+PASS	Table 1 Panel A col 2 (reg): ex_exp_dr s.e. vs tab1a.txt	ours=0.26	target=0.26
+PASS	Table 1 Panel A col 2 (reg): ex_exp_fr coefficient vs log	ours=-0.6692700	target=-.66927
+PASS	Table 1 Panel A col 2 (reg): ex_exp_fr s.e. vs log	ours=0.2097429	target=.2097429
+PASS	Table 1 Panel A col 2 (reg): ex_exp_fr coefficient vs tab1a.txt	ours=-0.67	target=-0.67
+PASS	Table 1 Panel A col 2 (reg): ex_exp_fr s.e. vs tab1a.txt	ours=0.21	target=0.21
+PASS	Table 1 Panel A col 3 (reg): N	ours=3610	target=3610
+PASS	Table 1 Panel A col 3 (reg): clusters	ours=1805	target=1805
+PASS	Table 1 Panel A col 3 (reg): ex_exp_dr coefficient vs log	ours=0.3364655	target=.3364655
+PASS	Table 1 Panel A col 3 (reg): ex_exp_dr s.e. vs log	ours=0.2574458	target=.2574458
+PASS	Table 1 Panel A col 3 (reg): ex_exp_dr coefficient vs tab1a.txt	ours=0.34	target=0.34
+PASS	Table 1 Panel A col 3 (reg): ex_exp_dr s.e. vs tab1a.txt	ours=0.26	target=0.26
+PASS	Table 1 Panel A col 3 (reg): ex_exp_fr coefficient vs log	ours=-0.4680734	target=-.4680734
+PASS	Table 1 Panel A col 3 (reg): ex_exp_fr s.e. vs log	ours=0.1391935	target=.1391935
+PASS	Table 1 Panel A col 3 (reg): ex_exp_fr coefficient vs tab1a.txt	ours=-0.47	target=-0.47
+PASS	Table 1 Panel A col 3 (reg): ex_exp_fr s.e. vs tab1a.txt	ours=0.14	target=0.14
+PASS	Table 1 Panel A col 4 (reg): N	ours=3610	target=3610
+PASS	Table 1 Panel A col 4 (reg): clusters	ours=1805	target=1805
+PASS	Table 1 Panel A col 4 (reg): ex_exp_dr coefficient vs log	ours=-0.1686681	target=-.1686681
+PASS	Table 1 Panel A col 4 (reg): ex_exp_dr s.e. vs log	ours=0.2313826	target=.2313826
+PASS	Table 1 Panel A col 4 (reg): ex_exp_dr coefficient vs tab1a.txt	ours=-0.17	target=-0.17
+PASS	Table 1 Panel A col 4 (reg): ex_exp_dr s.e. vs tab1a.txt	ours=0.23	target=0.23
+PASS	Table 1 Panel A col 4 (reg): ex_exp_fr coefficient vs log	ours=-0.4918286	target=-.4918286
+PASS	Table 1 Panel A col 4 (reg): ex_exp_fr s.e. vs log	ours=0.1226628	target=.1226628
+PASS	Table 1 Panel A col 4 (reg): ex_exp_fr coefficient vs tab1a.txt	ours=-0.49	target=-0.49
+PASS	Table 1 Panel A col 4 (reg): ex_exp_fr s.e. vs tab1a.txt	ours=0.12	target=0.12
+PASS	Table 1 Panel A col 5 (reg): N	ours=502	target=502
+PASS	Table 1 Panel A col 5 (reg): clusters	ours=251	target=251
+PASS	Table 1 Panel A col 5 (reg): ex_exp_dr coefficient vs log	ours=0.6489698	target=.6489698
+PASS	Table 1 Panel A col 5 (reg): ex_exp_dr s.e. vs log	ours=0.3587137	target=.3587137
+PASS	Table 1 Panel A col 5 (reg): ex_exp_dr coefficient vs tab1a.txt	ours=0.65	target=0.65
+PASS	Table 1 Panel A col 5 (reg): ex_exp_dr s.e. vs tab1a.txt	ours=0.36	target=0.36
+PASS	Table 1 Panel A col 5 (reg): ex_exp_fr coefficient vs log	ours=-0.5738398	target=-.5738398
+PASS	Table 1 Panel A col 5 (reg): ex_exp_fr s.e. vs log	ours=0.1292051	target=.1292051
+PASS	Table 1 Panel A col 5 (reg): ex_exp_fr coefficient vs tab1a.txt	ours=-0.57	target=-0.57
+PASS	Table 1 Panel A col 5 (reg): ex_exp_fr s.e. vs tab1a.txt	ours=0.13	target=0.13
+PASS	Table 1 Panel A col 6 (xtreg): N	ours=3610	target=3610
+PASS	Table 1 Panel A col 6 (xtreg): clusters	ours=1805	target=1805
+PASS	Table 1 Panel A col 6 (xtreg): ex_exp_dr coefficient vs log	ours=-0.1865578	target=-.1865578
+PASS	Table 1 Panel A col 6 (xtreg): ex_exp_dr s.e. vs log	ours=0.7464253	target=.7464253
+PASS	Table 1 Panel A col 6 (xtreg): ex_exp_dr coefficient vs tab1a.txt	ours=-0.19	target=-0.19
+PASS	Table 1 Panel A col 6 (xtreg): ex_exp_dr s.e. vs tab1a.txt	ours=0.75	target=0.75
+PASS	Table 1 Panel A col 6 (xtreg): ex_exp_fr coefficient vs log	ours=-0.5285596	target=-.5285596
+PASS	Table 1 Panel A col 6 (xtreg): ex_exp_fr s.e. vs log	ours=0.2231767	target=.2231767
+PASS	Table 1 Panel A col 6 (xtreg): ex_exp_fr coefficient vs tab1a.txt	ours=-0.53	target=-0.53
+PASS	Table 1 Panel A col 6 (xtreg): ex_exp_fr s.e. vs tab1a.txt	ours=0.22	target=0.22
+PASS	Table 1 Panel B col 1 (ivreg2): N	ours=3610	target=3610
+PASS	Table 1 Panel B col 1 (ivreg2): clusters	ours=1805	target=1805
+PASS	Table 1 Panel B col 1 (ivreg2): exp_dr coefficient vs log	ours=-0.5746716	target=-.5746716
+PASS	Table 1 Panel B col 1 (ivreg2): exp_dr s.e. vs log	ours=0.3263711	target=.3263711
+PASS	Table 1 Panel B col 1 (ivreg2): exp_dr coefficient vs tab1b.txt	ours=-0.57	target=-0.57
+PASS	Table 1 Panel B col 1 (ivreg2): exp_dr s.e. vs tab1b.txt	ours=0.33	target=0.33
+PASS	Table 1 Panel B col 1 (ivreg2): exp_fr coefficient vs log	ours=-0.6708968	target=-.6708968
+PASS	Table 1 Panel B col 1 (ivreg2): exp_fr s.e. vs log	ours=0.1818439	target=.1818439
+PASS	Table 1 Panel B col 1 (ivreg2): exp_fr coefficient vs tab1b.txt	ours=-0.67	target=-0.67
+PASS	Table 1 Panel B col 1 (ivreg2): exp_fr s.e. vs tab1b.txt	ours=0.18	target=0.18
+PASS	Table 1 Panel B col 2 (ivreg2): N	ours=3610	target=3610
+PASS	Table 1 Panel B col 2 (ivreg2): clusters	ours=1805	target=1805
+PASS	Table 1 Panel B col 2 (ivreg2): exp_dr coefficient vs log	ours=-0.0722910	target=-.072291
+PASS	Table 1 Panel B col 2 (ivreg2): exp_dr s.e. vs log	ours=0.2258341	target=.2258341
+PASS	Table 1 Panel B col 2 (ivreg2): exp_dr coefficient vs tab1b.txt	ours=-0.07	target=-0.07
+PASS	Table 1 Panel B col 2 (ivreg2): exp_dr s.e. vs tab1b.txt	ours=0.23	target=0.23
+PASS	Table 1 Panel B col 2 (ivreg2): exp_fr coefficient vs log	ours=-0.7480010	target=-.748001
+PASS	Table 1 Panel B col 2 (ivreg2): exp_fr s.e. vs log	ours=0.1913806	target=.1913806
+PASS	Table 1 Panel B col 2 (ivreg2): exp_fr coefficient vs tab1b.txt	ours=-0.75	target=-0.75
+PASS	Table 1 Panel B col 2 (ivreg2): exp_fr s.e. vs tab1b.txt	ours=0.19	target=0.19
+PASS	Table 1 Panel B col 3 (ivreg2): N	ours=3610	target=3610
+PASS	Table 1 Panel B col 3 (ivreg2): clusters	ours=1805	target=1805
+PASS	Table 1 Panel B col 3 (ivreg2): exp_dr coefficient vs log	ours=0.3031340	target=.303134
+PASS	Table 1 Panel B col 3 (ivreg2): exp_dr s.e. vs log	ours=0.2420374	target=.2420374
+PASS	Table 1 Panel B col 3 (ivreg2): exp_dr coefficient vs tab1b.txt	ours=0.30	target=0.30
+PASS	Table 1 Panel B col 3 (ivreg2): exp_dr s.e. vs tab1b.txt	ours=0.24	target=0.24
+PASS	Table 1 Panel B col 3 (ivreg2): exp_fr coefficient vs log	ours=-0.5762569	target=-.5762569
+PASS	Table 1 Panel B col 3 (ivreg2): exp_fr s.e. vs log	ours=0.1420290	target=.142029
+PASS	Table 1 Panel B col 3 (ivreg2): exp_fr coefficient vs tab1b.txt	ours=-0.58	target=-0.58
+PASS	Table 1 Panel B col 3 (ivreg2): exp_fr s.e. vs tab1b.txt	ours=0.14	target=0.14
+PASS	Table 1 Panel B col 4 (ivreg2): N	ours=3610	target=3610
+PASS	Table 1 Panel B col 4 (ivreg2): clusters	ours=1805	target=1805
+PASS	Table 1 Panel B col 4 (ivreg2): exp_dr coefficient vs log	ours=-0.1746661	target=-.1746661
+PASS	Table 1 Panel B col 4 (ivreg2): exp_dr s.e. vs log	ours=0.2444711	target=.2444711
+PASS	Table 1 Panel B col 4 (ivreg2): exp_dr coefficient vs tab1b.txt	ours=-0.17	target=-0.17
+PASS	Table 1 Panel B col 4 (ivreg2): exp_dr s.e. vs tab1b.txt	ours=0.24	target=0.24
+PASS	Table 1 Panel B col 4 (ivreg2): exp_fr coefficient vs log	ours=-0.6095701	target=-.6095701
+PASS	Table 1 Panel B col 4 (ivreg2): exp_fr s.e. vs log	ours=0.1599805	target=.1599805
+PASS	Table 1 Panel B col 4 (ivreg2): exp_fr coefficient vs tab1b.txt	ours=-0.61	target=-0.61
+PASS	Table 1 Panel B col 4 (ivreg2): exp_fr s.e. vs tab1b.txt	ours=0.16	target=0.16
+PASS	Table 1 Panel B col 5 (ivreg2): N	ours=502	target=502
+PASS	Table 1 Panel B col 5 (ivreg2): clusters	ours=251	target=251
+PASS	Table 1 Panel B col 5 (ivreg2): exp_dr coefficient vs log	ours=0.5801163	target=.5801163
+PASS	Table 1 Panel B col 5 (ivreg2): exp_dr s.e. vs log	ours=0.2942735	target=.2942735
+PASS	Table 1 Panel B col 5 (ivreg2): exp_dr coefficient vs tab1b.txt	ours=0.58	target=0.58
+PASS	Table 1 Panel B col 5 (ivreg2): exp_dr s.e. vs tab1b.txt	ours=0.29	target=0.29
+PASS	Table 1 Panel B col 5 (ivreg2): exp_fr coefficient vs log	ours=-0.7189120	target=-.718912
+PASS	Table 1 Panel B col 5 (ivreg2): exp_fr s.e. vs log	ours=0.1281968	target=.1281968
+PASS	Table 1 Panel B col 5 (ivreg2): exp_fr coefficient vs tab1b.txt	ours=-0.72	target=-0.72
+PASS	Table 1 Panel B col 5 (ivreg2): exp_fr s.e. vs tab1b.txt	ours=0.13	target=0.13
+PASS	Table 1 Panel B col 6 (xtivreg2): N	ours=3610	target=3610
+PASS	Table 1 Panel B col 6 (xtivreg2): clusters	ours=1805	target=1805
+PASS	Table 1 Panel B col 6 (xtivreg2): exp_dr coefficient vs log	ours=-0.1130511	target=-.1130511
+PASS	Table 1 Panel B col 6 (xtivreg2): exp_dr s.e. vs log	ours=0.3327616	target=.3327616
+PASS	Table 1 Panel B col 6 (xtivreg2): exp_dr coefficient vs tab1b.txt	ours=-0.11	target=-0.11
+PASS	Table 1 Panel B col 6 (xtivreg2): exp_dr s.e. vs tab1b.txt	ours=0.33	target=0.33
+PASS	Table 1 Panel B col 6 (xtivreg2): exp_fr coefficient vs log	ours=-0.5243886	target=-.5243886
+PASS	Table 1 Panel B col 6 (xtivreg2): exp_fr s.e. vs log	ours=0.2318894	target=.2318894
+PASS	Table 1 Panel B col 6 (xtivreg2): exp_fr coefficient vs tab1b.txt	ours=-0.52	target=-0.52
+PASS	Table 1 Panel B col 6 (xtivreg2): exp_fr s.e. vs tab1b.txt	ours=0.23	target=0.23
+PASS	Table 1 Panel C col 1 (reg): N	ours=3612	target=3612
+PASS	Table 1 Panel C col 1 (reg): clusters	ours=1806	target=1806
+PASS	Table 1 Panel C col 1 (reg): ex_exp_dr coefficient vs log	ours=0.9629155	target=.9629155
+PASS	Table 1 Panel C col 1 (reg): ex_exp_dr s.e. vs log	ours=0.0225091	target=.0225091
+PASS	Table 1 Panel C col 1 (reg): ex_exp_dr coefficient vs tab1c.txt	ours=0.96	target=0.96
+PASS	Table 1 Panel C col 1 (reg): ex_exp_dr s.e. vs tab1c.txt	ours=0.02	target=0.02
+PASS	Table 1 Panel C col 1 (reg): ex_exp_fr coefficient vs log	ours=0.0563871	target=.0563871
+PASS	Table 1 Panel C col 1 (reg): ex_exp_fr s.e. vs log	ours=0.0174602	target=.0174602
+PASS	Table 1 Panel C col 1 (reg): ex_exp_fr coefficient vs tab1c.txt	ours=0.06	target=0.06
+PASS	Table 1 Panel C col 1 (reg): ex_exp_fr s.e. vs tab1c.txt	ours=0.02	target=0.02
+PASS	Table 1 Panel C col 2 (reg): N	ours=3612	target=3612
+PASS	Table 1 Panel C col 2 (reg): clusters	ours=1806	target=1806
+PASS	Table 1 Panel C col 2 (reg): ex_exp_dr coefficient vs log	ours=1.1237846	target=1.123785
+PASS	Table 1 Panel C col 2 (reg): ex_exp_dr s.e. vs log	ours=0.0526425	target=.0526425
+PASS	Table 1 Panel C col 2 (reg): ex_exp_dr coefficient vs tab1c.txt	ours=1.12	target=1.12
+PASS	Table 1 Panel C col 2 (reg): ex_exp_dr s.e. vs tab1c.txt	ours=0.05	target=0.05
+PASS	Table 1 Panel C col 2 (reg): ex_exp_fr coefficient vs log	ours=0.0457483	target=.0457483
+PASS	Table 1 Panel C col 2 (reg): ex_exp_fr s.e. vs log	ours=0.0165007	target=.0165007
+PASS	Table 1 Panel C col 2 (reg): ex_exp_fr coefficient vs tab1c.txt	ours=0.05	target=0.05
+PASS	Table 1 Panel C col 2 (reg): ex_exp_fr s.e. vs tab1c.txt	ours=0.02	target=0.02
+PASS	Table 1 Panel C col 3 (reg): N	ours=3612	target=3612
+PASS	Table 1 Panel C col 3 (reg): clusters	ours=1806	target=1806
+PASS	Table 1 Panel C col 3 (reg): ex_exp_dr coefficient vs log	ours=1.0576830	target=1.057683
+PASS	Table 1 Panel C col 3 (reg): ex_exp_dr s.e. vs log	ours=0.0524334	target=.0524334
+PASS	Table 1 Panel C col 3 (reg): ex_exp_dr coefficient vs tab1c.txt	ours=1.06	target=1.06
+PASS	Table 1 Panel C col 3 (reg): ex_exp_dr s.e. vs tab1c.txt	ours=0.05	target=0.05
+PASS	Table 1 Panel C col 3 (reg): ex_exp_fr coefficient vs log	ours=0.0175947	target=.0175947
+PASS	Table 1 Panel C col 3 (reg): ex_exp_fr s.e. vs log	ours=0.0133227	target=.0133227
+PASS	Table 1 Panel C col 3 (reg): ex_exp_fr coefficient vs tab1c.txt	ours=0.02	target=0.02
+PASS	Table 1 Panel C col 3 (reg): ex_exp_fr s.e. vs tab1c.txt	ours=0.01	target=0.01
+PASS	Table 1 Panel C col 4 (reg): N	ours=3612	target=3612
+PASS	Table 1 Panel C col 4 (reg): clusters	ours=1806	target=1806
+PASS	Table 1 Panel C col 4 (reg): ex_exp_dr coefficient vs log	ours=0.9338401	target=.9338401
+PASS	Table 1 Panel C col 4 (reg): ex_exp_dr s.e. vs log	ours=0.0152435	target=.0152435
+PASS	Table 1 Panel C col 4 (reg): ex_exp_dr coefficient vs tab1c.txt	ours=0.93	target=0.93
+PASS	Table 1 Panel C col 4 (reg): ex_exp_dr s.e. vs tab1c.txt	ours=0.02	target=0.02
+PASS	Table 1 Panel C col 4 (reg): ex_exp_fr coefficient vs log	ours=0.0504893	target=.0504893
+PASS	Table 1 Panel C col 4 (reg): ex_exp_fr s.e. vs log	ours=0.0124191	target=.0124191
+PASS	Table 1 Panel C col 4 (reg): ex_exp_fr coefficient vs tab1c.txt	ours=0.05	target=0.05
+PASS	Table 1 Panel C col 4 (reg): ex_exp_fr s.e. vs tab1c.txt	ours=0.01	target=0.01
+PASS	Table 1 Panel C col 5 (reg): N	ours=502	target=502
+PASS	Table 1 Panel C col 5 (reg): clusters	ours=251	target=251
+PASS	Table 1 Panel C col 5 (reg): ex_exp_dr coefficient vs log	ours=1.1899985	target=1.189998
+PASS	Table 1 Panel C col 5 (reg): ex_exp_dr s.e. vs log	ours=0.0673672	target=.0673672
+PASS	Table 1 Panel C col 5 (reg): ex_exp_dr coefficient vs tab1c.txt	ours=1.19	target=1.19
+PASS	Table 1 Panel C col 5 (reg): ex_exp_dr s.e. vs tab1c.txt	ours=0.07	target=0.07
+PASS	Table 1 Panel C col 5 (reg): ex_exp_fr coefficient vs log	ours=0.0208654	target=.0208654
+PASS	Table 1 Panel C col 5 (reg): ex_exp_fr s.e. vs log	ours=0.0097171	target=.0097171
+PASS	Table 1 Panel C col 5 (reg): ex_exp_fr coefficient vs tab1c.txt	ours=0.02	target=0.02
+PASS	Table 1 Panel C col 5 (reg): ex_exp_fr s.e. vs tab1c.txt	ours=0.01	target=0.01
+PASS	Table 1 Panel C col 6 (xtreg): N	ours=3612	target=3612
+PASS	Table 1 Panel C col 6 (xtreg): clusters	ours=1806	target=1806
+PASS	Table 1 Panel C col 6 (xtreg): ex_exp_dr coefficient vs log	ours=2.3186112	target=2.318611
+PASS	Table 1 Panel C col 6 (xtreg): ex_exp_dr s.e. vs log	ours=0.0598773	target=.0598773
+PASS	Table 1 Panel C col 6 (xtreg): ex_exp_dr coefficient vs tab1c.txt	ours=2.32	target=2.32
+PASS	Table 1 Panel C col 6 (xtreg): ex_exp_dr s.e. vs tab1c.txt	ours=0.06	target=0.06
+PASS	Table 1 Panel C col 6 (xtreg): ex_exp_fr coefficient vs log	ours=-0.0335486	target=-.0335486
+PASS	Table 1 Panel C col 6 (xtreg): ex_exp_fr s.e. vs log	ours=0.0094940	target=.009494
+PASS	Table 1 Panel C col 6 (xtreg): ex_exp_fr coefficient vs tab1c.txt	ours=-0.03	target=-0.03
+PASS	Table 1 Panel C col 6 (xtreg): ex_exp_fr s.e. vs tab1c.txt	ours=0.01	target=0.01
+PASS	Table 1 Panel D col 1 (reg): N	ours=3612	target=3612
+PASS	Table 1 Panel D col 1 (reg): clusters	ours=1806	target=1806
+PASS	Table 1 Panel D col 1 (reg): ex_exp_dr coefficient vs log	ours=0.0725469	target=.0725469
+PASS	Table 1 Panel D col 1 (reg): ex_exp_dr s.e. vs log	ours=0.0372852	target=.0372852
+PASS	Table 1 Panel D col 1 (reg): ex_exp_dr coefficient vs tab1d.txt	ours=0.07	target=0.07
+PASS	Table 1 Panel D col 1 (reg): ex_exp_dr s.e. vs tab1d.txt	ours=0.04	target=0.04
+PASS	Table 1 Panel D col 1 (reg): ex_exp_fr coefficient vs log	ours=0.8880471	target=.8880471
+PASS	Table 1 Panel D col 1 (reg): ex_exp_fr s.e. vs log	ours=0.0701776	target=.0701776
+PASS	Table 1 Panel D col 1 (reg): ex_exp_fr coefficient vs tab1d.txt	ours=0.89	target=0.89
+PASS	Table 1 Panel D col 1 (reg): ex_exp_fr s.e. vs tab1d.txt	ours=0.07	target=0.07
+PASS	Table 1 Panel D col 2 (reg): N	ours=3612	target=3612
+PASS	Table 1 Panel D col 2 (reg): clusters	ours=1806	target=1806
+PASS	Table 1 Panel D col 2 (reg): ex_exp_dr coefficient vs log	ours=0.1352405	target=.1352405
+PASS	Table 1 Panel D col 2 (reg): ex_exp_dr s.e. vs log	ours=0.0632684	target=.0632684
+PASS	Table 1 Panel D col 2 (reg): ex_exp_dr coefficient vs tab1d.txt	ours=0.14	target=0.14
+PASS	Table 1 Panel D col 2 (reg): ex_exp_dr s.e. vs tab1d.txt	ours=0.06	target=0.06
+PASS	Table 1 Panel D col 2 (reg): ex_exp_fr coefficient vs log	ours=0.8903234	target=.8903234
+PASS	Table 1 Panel D col 2 (reg): ex_exp_fr s.e. vs log	ours=0.0667931	target=.0667931
+PASS	Table 1 Panel D col 2 (reg): ex_exp_fr coefficient vs tab1d.txt	ours=0.89	target=0.89
+PASS	Table 1 Panel D col 2 (reg): ex_exp_fr s.e. vs tab1d.txt	ours=0.07	target=0.07
+PASS	Table 1 Panel D col 3 (reg): N	ours=3612	target=3612
+PASS	Table 1 Panel D col 3 (reg): clusters	ours=1806	target=1806
+PASS	Table 1 Panel D col 3 (reg): ex_exp_dr coefficient vs log	ours=-0.0274989	target=-.0274989
+PASS	Table 1 Panel D col 3 (reg): ex_exp_dr s.e. vs log	ours=0.0531093	target=.0531093
+PASS	Table 1 Panel D col 3 (reg): ex_exp_dr coefficient vs tab1d.txt	ours=-0.03	target=-0.03
+PASS	Table 1 Panel D col 3 (reg): ex_exp_dr s.e. vs tab1d.txt	ours=0.05	target=0.05
+PASS	Table 1 Panel D col 3 (reg): ex_exp_fr coefficient vs log	ours=0.8215215	target=.8215215
+PASS	Table 1 Panel D col 3 (reg): ex_exp_fr s.e. vs log	ours=0.0621206	target=.0621206
+PASS	Table 1 Panel D col 3 (reg): ex_exp_fr coefficient vs tab1d.txt	ours=0.82	target=0.82
+PASS	Table 1 Panel D col 3 (reg): ex_exp_fr s.e. vs tab1d.txt	ours=0.06	target=0.06
+PASS	Table 1 Panel D col 4 (reg): N	ours=3612	target=3612
+PASS	Table 1 Panel D col 4 (reg): clusters	ours=1806	target=1806
+PASS	Table 1 Panel D col 4 (reg): ex_exp_dr coefficient vs log	ours=0.0091074	target=.0091074
+PASS	Table 1 Panel D col 4 (reg): ex_exp_dr s.e. vs log	ours=0.0366379	target=.0366379
+PASS	Table 1 Panel D col 4 (reg): ex_exp_dr coefficient vs tab1d.txt	ours=0.01	target=0.01
+PASS	Table 1 Panel D col 4 (reg): ex_exp_dr s.e. vs tab1d.txt	ours=0.04	target=0.04
+PASS	Table 1 Panel D col 4 (reg): ex_exp_fr coefficient vs log	ours=0.7923757	target=.7923757
+PASS	Table 1 Panel D col 4 (reg): ex_exp_fr s.e. vs log	ours=0.0603648	target=.0603648
+PASS	Table 1 Panel D col 4 (reg): ex_exp_fr coefficient vs tab1d.txt	ours=0.79	target=0.79
+PASS	Table 1 Panel D col 4 (reg): ex_exp_fr s.e. vs tab1d.txt	ours=0.06	target=0.06
+PASS	Table 1 Panel D col 5 (reg): N	ours=502	target=502
+PASS	Table 1 Panel D col 5 (reg): clusters	ours=251	target=251
+PASS	Table 1 Panel D col 5 (reg): ex_exp_dr coefficient vs log	ours=0.0575421	target=.0575421
+PASS	Table 1 Panel D col 5 (reg): ex_exp_dr s.e. vs log	ours=0.0900904	target=.0900904
+PASS	Table 1 Panel D col 5 (reg): ex_exp_dr coefficient vs tab1d.txt	ours=0.06	target=0.06
+PASS	Table 1 Panel D col 5 (reg): ex_exp_dr s.e. vs tab1d.txt	ours=0.09	target=0.09
+PASS	Table 1 Panel D col 5 (reg): ex_exp_fr coefficient vs log	ours=0.8150430	target=.815043
+PASS	Table 1 Panel D col 5 (reg): ex_exp_fr s.e. vs log	ours=0.0587579	target=.0587579
+PASS	Table 1 Panel D col 5 (reg): ex_exp_fr coefficient vs tab1d.txt	ours=0.82	target=0.82
+PASS	Table 1 Panel D col 5 (reg): ex_exp_fr s.e. vs tab1d.txt	ours=0.06	target=0.06
+PASS	Table 1 Panel D col 6 (xtreg): N	ours=3612	target=3612
+PASS	Table 1 Panel D col 6 (xtreg): clusters	ours=1806	target=1806
+PASS	Table 1 Panel D col 6 (xtreg): ex_exp_dr coefficient vs log	ours=-0.1441050	target=-.144105
+PASS	Table 1 Panel D col 6 (xtreg): ex_exp_dr s.e. vs log	ours=0.1390061	target=.1390061
+PASS	Table 1 Panel D col 6 (xtreg): ex_exp_dr coefficient vs tab1d.txt	ours=-0.14	target=-0.14
+PASS	Table 1 Panel D col 6 (xtreg): ex_exp_dr s.e. vs tab1d.txt	ours=0.14	target=0.14
+PASS	Table 1 Panel D col 6 (xtreg): ex_exp_fr coefficient vs log	ours=1.0151879	target=1.015188
+PASS	Table 1 Panel D col 6 (xtreg): ex_exp_fr s.e. vs log	ours=0.0696488	target=.0696488
+PASS	Table 1 Panel D col 6 (xtreg): ex_exp_fr coefficient vs tab1d.txt	ours=1.02	target=1.02
+PASS	Table 1 Panel D col 6 (xtreg): ex_exp_fr s.e. vs tab1d.txt	ours=0.07	target=0.07
+PASS	SECOND weighted mean of exp_fr (column 3 sample)	ours=0.3023	target=0.30
+PASS	SECOND points a decade = coef x mean	ours=0.1742	target=0.17
+FAIL	SECOND points over 1990-2015 = x 2.5	ours=0.4355	target=0.43
+PASS	SECOND jobs = x 62 million / 100 (population as printed)	ours=269,990	target=about 270,000
+DIAGNOSTIC (on the miss above, added after the first run)	ours: coef x mean x 2.5 = 0.4355, which rounds to 0.44; from the printed rounded figures, 0.17 x 2.5 = 0.425 and 0.58 x 0.30 x 2.5 = 0.435; the paper does not say which product it rounded
+INFO	weighted s.d. of exp_fr (paper Section 6.3: 1.34)	ours=1.3435
+SUMMARY	244 passed, 1 failed

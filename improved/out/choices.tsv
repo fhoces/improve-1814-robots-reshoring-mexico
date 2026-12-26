@@ -1,0 +1,10 @@
+choice	option_taken	place_in_paper_or_code	moves_main_number
+estimator	two-stage least squares as Stata ivreg2: endogenous exposures to domestic and foreign robots, instrumented by the external exposures (robots in other countries); all controls in the instrument set; constant	Table 1 Panel B; 01-reg_cz_stacked.do, Table 1 block	yes (OLS gives -0.55 (0.16))
+weights	analytic weights, 1990 working-age population of the commuting zone; raw values (scale does not matter)	notes to Table 1; [w=n_workage1990] in the do-file	yes (unweighted gives -0.61 (0.16), which is column 4)
+standard errors	clustered by commuting zone; ivreg2 without the option small applies no finite-sample factor; Stata reg applies G/(G-1)(N-1)/(N-K)	notes to Table 1; cluster(cz) in the do-file	only the standard error, in the third decimal or beyond
+factor variables	period dummy for 2000 (base 1990); region dummies 2 to 8 (base 1)	notes to Table 1 (period and region fixed effects); i.year i.region	no
+sample	rows with no missing value in any variable of the command (two rows of one commuting zone have no outcome): 3,610 rows, 1,805 clusters; column 5 keeps commuting zones with Maquiladora employment in 1990	notes to Table 1; Stata listwise deletion; if exp_maq1990!=0	no (N is a gate)
+precision	23 of the 30 variables are stored as single precision; widened exactly to double, as Stata computes	01-final_data/cz_stacked.dta	no
+column 6	within transformation by commuting zone (weights constant within a zone); regressors that become constant dropped, as in the log; xtivreg2 with no finite-sample factor; xtreg fe with G/(G-1)(N-1)/(N-K), K = kept regressors + constant	notes to Table 1 (CZ trends); xtreg / xtivreg2 fe in the do-file	no (column 6 is not the main number)
+mean exposure for the magnitude	mean of exposure to foreign robots weighted by the 1990 working-age population over the 3,610 rows of column 3: 0.3023	Section 5.4 (0.30) and Section 6.3 (mean 0.30, s.d. 1.34)	no (it enters only the 270,000)
+national population for the magnitude	62 million, as printed (average working-age population 1990 to 2015; not in the package)	Section 5.4	no (it enters only the 270,000)

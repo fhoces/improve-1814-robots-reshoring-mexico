@@ -1,0 +1,5 @@
+PASS	unweighted 2SLS, column 3 controls must not give -0.58 (0.14)	gives -0.6096 (0.1600)
+PASS	OLS without instruments, column 3 controls must not give -0.58 (0.14)	gives -0.5485 (0.1589)
+PASS	instrument ex_exp_fr shuffled across rows must not give -0.58 (0.14)	gives -2.0296 (5.7905)
+PASS	missing input stops with a clear message	STOP: input missing: replication_package_faber20.zip is not in the inputs folder. Get it from https://data.mendeley.com/
+ALL TESTS PASSED
