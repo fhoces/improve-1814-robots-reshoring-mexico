@@ -5,15 +5,15 @@
 | Study | Robots and Reshoring: Evidence from Mexican Labor Markets |
 | Authors | Marius Faber, 2020 |
 | Version used | The author's manuscript of 20 May 2020 of the article in the Journal of International Economics 127 (2020), 103384, https://doi.org/10.1016/j.jinteco.2020.103384, with the author's replication package on Mendeley Data (version 1, 2 September 2020, https://doi.org/10.17632/9f59b854p6.1) |
-| Census score before | 4 of 7: licensed software: the author's data and code are public in the archive Mendeley Data, and all of the code is written for Stata, which is paid software |
-| Census score after | 6 of 7: the main result about robots runs again with free software from the author's prepared data set; marks "our translation; the author's prepared data" |
+| Census score before | 3 of 6: licensed software: the author's data and code are public in the archive Mendeley Data, and all of the code is written for Stata, which is paid software |
+| Census score after | 5 of 6: the main result about robots runs again with free software from the author's prepared data set; marks "our translation; the author's prepared data" |
 | Date | 26 December 2026 |
 | Done by | Claude Opus 5.5 (claude-opus-5-5), under the census project's improvement protocol |
 | Cost | 3.95 dollars at API list prices: 2.09 for the searches, the code and its checks and 1.86 for the second check and this repository |
 
 ## 1. Summary
 
-The author published the prepared data set and the Stata code behind every table, but the code runs only with a Stata licence. This improvement translates the 24 regressions of Table 1 into Python and runs them on the author's prepared data set of Mexican commuting zones. The main result, that one more robot per 1,000 workers in exposure to US robots lowers the growth of the employment-to-population ratio by 0.58 percentage points a decade (standard error 0.14, 3,610 observations), comes out as -0.5762569 (0.1420290), the same digits as the author's log. The score is 6, not 7, because the prepared data set rests on robot counts of the International Federation of Robotics, which are sold under licence.
+The author published the prepared data set and the Stata code behind every table, but the code runs only with a Stata licence. This improvement translates the 24 regressions of Table 1 into Python and runs them on the author's prepared data set of Mexican commuting zones. The main result, that one more robot per 1,000 workers in exposure to US robots lowers the growth of the employment-to-population ratio by 0.58 percentage points a decade (standard error 0.14, 3,610 observations), comes out as -0.5762569 (0.1420290), the same digits as the author's log. The score is 5, not 6, because the prepared data set rests on robot counts of the International Federation of Robotics, which are sold under licence.
 
 ## 2. What the author published
 
